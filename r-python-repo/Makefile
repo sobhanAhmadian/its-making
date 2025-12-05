@@ -23,6 +23,7 @@ change-r-lang:
 r-deps:
 	pixi run Rscript -e 'install.packages("remotes")'
 	pixi run Rscript -e 'install.packages("AsioHeaders")'
+	pixi run Rscript -e 'install.packages("systemfonts")'
 	pixi run Rscript -e 'remotes::install_github("nx10/httpgd")'
 	pixi run Rscript -e 'renv::snapshot(type = "all")'
 
